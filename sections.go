@@ -1,5 +1,5 @@
 // Package pagination implements a pagination solution for multiple front-ends.
-package pagination // import "vimagination.zapto.org/pagination"
+package pagination
 
 import "strings"
 
